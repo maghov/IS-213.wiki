@@ -10,4 +10,4 @@ Testing is an important feature that we encourage people to help us out with. In
 ![alt text](http://i.imgur.com/3H06Fd2.png)
 5. This generates a new folder, with a new swift file, in here you may write the necessary functions to carry out the tests that you wish. 
 
-![this](http://imgur.com/28f8e427-ac53-4697-b3fe-0c6f358845c5)
+![alt text](http://i.imgur.com/HNAvxOq.png)
