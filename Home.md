@@ -1,6 +1,6 @@
 ####  Welcome to the IS-213 wiki!
 
-This wiki includes more detailed guides and information on how you can setup our project on different types of platforms. If you have not yet our read our [ReadMe](https://github.com/maghov/IS-213/blob/master/README.md) file, we encourage you to do this before looking into the guides provided here in the wiki.
+This wiki includes more detailed guides and information on how you can setup our project on different types of platforms. If you have not yet seen or read our [ReadMe](https://github.com/maghov/IS-213/blob/master/README.md) file, we encourage you to do this before looking into the guides provided here in the wiki.
 Below is a list of various guides that shows you a step by step walkthrough of getting our project up and running.
 
 - [Installing the necessary programs](https://github.com/maghov/IS-213/wiki/Installation)
