@@ -21,3 +21,7 @@ Step 4: Navigate and Check if the installation worked, and run the project (Take
 
 
 [Link to video!](https://youtu.be/mtVy_PVXAY0)
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=mtVy_PVXAY0
+" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
