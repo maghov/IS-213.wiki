@@ -1,0 +1,1 @@
+Due to this project being made in Xcode, and seeing as we currently do not have access to an android device device, we have not yet made any attempts on running this project on an android device. The video below shows you how you can run this project on either Xcode or on an Iphone. 
