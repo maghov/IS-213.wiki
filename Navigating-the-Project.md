@@ -1,1 +1,0 @@
-Below is a video guide on how to navigate through the various files of our project and what each file does. This guide was made to aid people in seeing exactly what purposes the various parts of our project is for. 
