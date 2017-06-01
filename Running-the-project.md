@@ -4,4 +4,4 @@ If this is your first time trying to run this project, you will most likely get 
 
 Here is a short GIF showing the steps to fix this error: 
 
-![2014-10-22 11_35_09](https://zippy.gfycat.com/LimitedHeartfeltAidi.mp4)
+![Gif](https://gfycat.com/LimitedHeartfeltAidi)
