@@ -3,5 +3,3 @@ Due to this project being made in Xcode, and seeing as we currently do not have 
 If this is your first time trying to run this project, you will most likely get a non unique bundle identifier error. This can be fixed by first going to Targets > Bundle Identifier (a unique one must be types, for example YourName) > Signing > In the signing section you must then choose your Team
 
 [Here is a short GIF showing the steps to fix this error:](https://zippy.gfycat.com/LimitedHeartfeltAidi.mp4)
-
-https://zippy.gfycat.com/LimitedHeartfeltAidi.mp4
