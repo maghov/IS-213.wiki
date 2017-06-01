@@ -5,13 +5,14 @@ Transcript of the instructions on the video:
 Step 1: Download Xcode (it is already installed on my system)
 
 Step 2: Install cocoa pods
- sudo gem install cocoapods
+````
+sudo gem install cocoapods
+````
 
 Step 3: Clone the project from GitHub
-	- First way: Terminal
+	- First way: Terminal ````git clone https://github.com/maghov/IS-213.git ````
 	- Second way: Xcode
 	- Third way: Manually Downloading
 
 Step 4: Navigate and Check if the installation worked, and run the project (Takes a while to build for the first time)
-
 
