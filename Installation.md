@@ -19,4 +19,4 @@ git clone https://github.com/maghov/IS-213.git
 
 Step 4: Navigate and Check if the installation worked, and run the project (Takes a while to build for the first time)
 
-[![IMAGE ALT TEXT HERE](http://imgur.com/a/Qfoiv)](https://www.youtube.com/watch?v=mtVy_PVXAY0)
+[![IMAGE ALT TEXT HERE](http://i.imgur.com/eLJHiMX.jpg)](https://www.youtube.com/watch?v=mtVy_PVXAY0)
