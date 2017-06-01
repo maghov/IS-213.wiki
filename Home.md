@@ -8,4 +8,4 @@ Below is a list of various guides that shows you a step by step walkthrough of g
 - [Running the project on an iPhone](https://github.com/maghov/IS-213/wiki/Running-the-project)
 - [Getting started with Unit Testing](https://github.com/maghov/IS-213/wiki/Testing)
 
-Please note that this project is our first open source project, and is used mainly for learning purposes. We do not consider ourselves as experienced programmers, and many unorthodox ways of doing various tasks are probably present. With this in mind all help, advice and contributions are greatly appreciated. 
+Please note that this project is our first open source project, and is used mainly for learning purposes. We do not consider ourselves as experienced programmers, and many unorthodox ways of doing various tasks are most likely present. With this in mind all help, advice and contributions are greatly appreciated and requested. 
