@@ -10,9 +10,9 @@ sudo gem install cocoapods
 ````
 
 Step 3: Clone the project from GitHub
-	-First way: Terminal 
-	-Second way: Xcode
-	-Third way: Manually Downloading
+	*First way: Terminal 
+	*Second way: Xcode
+	*Third way: Manually Downloading
 
 Step 4: Navigate and Check if the installation worked, and run the project (Takes a while to build for the first time)
 
