@@ -10,7 +10,10 @@ sudo gem install cocoapods
 ````
 
 Step 3: Clone the project from GitHub
-	- First way: Terminal ````git clone https://github.com/maghov/IS-213.git ````
+	- First way: Terminal 
+````
+git clone https://github.com/maghov/IS-213.git
+ ````
 	- Second way: Xcode
 	- Third way: Manually Downloading
 
