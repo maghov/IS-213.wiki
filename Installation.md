@@ -23,5 +23,5 @@ Step 4: Navigate and Check if the installation worked, and run the project (Take
 [Link to video!](https://youtu.be/mtVy_PVXAY0)
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=mtVy_PVXAY0
-" target="_blank"><img src="blob:http://imgur.com/a961d796-d962-48ab-8ba2-fe58e2690c7d" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+" target="_blank"><img src="http://imgur.com/a961d796-d962-48ab-8ba2-fe58e2690c7d" 
+alt="Installation Video!" width="240" height="180" border="10" /></a>
