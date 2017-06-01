@@ -4,7 +4,6 @@ This wiki includes more detailed guides and information on how you can setup our
 Below is a list of various videos that shows you a step by step walkthrough of getting our project up and running.
 
 - [Installing the necessary programs](https://github.com/maghov/IS-213/wiki/Installation)
-- [Navigating through the project](https://github.com/maghov/IS-213/wiki/Navigating-the-Project)
 - [Running the project on an iPhone](https://github.com/maghov/IS-213/wiki/Running-the-project)
 - [Getting started with Unit Testing](https://github.com/maghov/IS-213/wiki/Testing)
 
