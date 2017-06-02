@@ -4,7 +4,7 @@ Below is a video guide of a more detailed installation process as compared to th
 
 ## Transcript of the instructions on the video: 
 
-Step 1: Download Xcode (it is already installed on my system)
+Step 1: Download Xcode 
 
 Step 2: Install cocoa pods
 ````
