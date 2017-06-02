@@ -7,5 +7,6 @@ If you have received this error, please follow the steps in the video below
 
 
 
-### A unique bundle identifier is missing
-If you have received the bundle identifier error this can be fixed by first going to Targets > Bundle Identifier (a unique one must be typed, for example YourName) > Signing > In the signing section you must then choose your team. [Here is a short GIF showing the steps to fix this error:](https://zippy.gfycat.com/LimitedHeartfeltAidi.mp4)
+### Dependency Analysis Error
+![alt text](http://i.imgur.com/pHZUSU2.png)
+If you have received the dependency analysis error, this can be fixed by first going to Targets > Bundle Identifier (a unique one must be typed, for example YourName) > Signing > In the signing section you must then choose your team. [Here is a short GIF showing the steps to fix this error:](https://zippy.gfycat.com/LimitedHeartfeltAidi.mp4)
