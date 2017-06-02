@@ -1,1 +1,1 @@
-[Home](https://github.com/maghov/IS-213/wiki)
+[Home](https://github.com/maghov/IS-213/wiki) [Contributing](https://github.com/maghov/IS-213/wiki/Contributing)
