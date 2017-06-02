@@ -1,4 +1,3 @@
-# Contributing
 We appreciate all types of contributors that wish to help us in this project. Programming skills are not a necessity, and people with different types of backgrounds are welcome to contribute. 
 
 ## No Code Related Contribution
