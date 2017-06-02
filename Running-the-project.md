@@ -14,3 +14,6 @@ Running a project on a connected device
 - Step 7: Choose your connected device and run it
 
 [![IMAGE ALT TEXT HERE](http://i.imgur.com/HYqJHsS.png)](https://www.youtube.com/watch?v=3CLQEafjVzc&feature=youtu.be)
+
+## Error Handling
+Please refer to the [Error Handling](https://github.com/maghov/IS-213/wiki/Error-Handling) page of our wiki for a solution of the most common errors when trying to run the project
