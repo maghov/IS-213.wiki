@@ -4,6 +4,9 @@
 ![IMAGE ALT TEXT HERE](http://i.imgur.com/MEXN3VI.png)
 If you have received this error, please follow the steps in the video below
 
+[![IMAGE ALT TEXT HERE](http://i.imgur.com/iPDGHJq.png)](https://www.youtube.com/watch?v=Q0-wG3hWbQM&feature=youtu.be)
+
+
 
 
 ### A unique bundle identifier is missing
