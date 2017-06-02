@@ -1,5 +1,3 @@
-## Error Handling
-
 ### Untrusted Developer
 ![IMAGE ALT TEXT HERE](http://i.imgur.com/MEXN3VI.png)
 If you have received this error, please follow the steps in the video below
