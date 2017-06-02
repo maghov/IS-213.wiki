@@ -1,1 +1,1 @@
-[Home](https://github.com/maghov/IS-213/wiki) [Contributing](https://github.com/maghov/IS-213/wiki/Contributing)
+[Home](https://github.com/maghov/IS-213/wiki) - [Contributing](https://github.com/maghov/IS-213/wiki/Contributing) - [Contributing](https://github.com/maghov/IS-213/wiki/Contributing) - [Installation](https://github.com/maghov/IS-213/wiki/Installation) - [Running the Project](https://github.com/maghov/IS-213/wiki/Running-the-project) - [Testing](https://github.com/maghov/IS-213/wiki/Testing) - [Error Handling](https://github.com/maghov/IS-213/wiki/Error-Handling)
